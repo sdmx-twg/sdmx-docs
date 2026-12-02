@@ -1,0 +1,12 @@
+# SDMX 2.0 Documentation Discovery Map
+
+SDMX 2.0 Technical Specifications. These are
+legacy specifications published as PDF, ZIP, XSD and XML files; SDMX 3.1 is
+the current version.
+
+## Getting Started
+
+- [SDMX 2.0 landing page](https://sdmx-twg.github.io/sdmx-docs/2.0/): Links to
+	all SDMX 2.0 specification sections, schemas and samples.
+- [SDMX latest documentation](https://sdmx-twg.github.io/sdmx-docs/latest/):
+	Current version of the SDMX technical specifications.
