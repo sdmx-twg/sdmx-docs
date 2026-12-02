@@ -1,0 +1,232 @@
+/* Format the copy link buttons and make the selected text being highlighted if a link is entered */
+.copy-link {
+  font-size: 0.8em;
+  color: #888;
+  visibility: hidden;
+}
+
+p:hover .copy-link,
+li:hover .copy-link {
+  visibility: visible;
+}
+
+.highlighted-anchor {
+  background-color: #ff8c00;
+  transition: background-color 1s ease;
+}
+
+/* Prevent code blocks before figure captions from being centered */
+figure .highlight,
+figure pre,
+figure .highlight pre {
+  text-align: left !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  display: block !important;
+}
+
+/* SDMx-inspired header styling for MkDocs Material */
+:root {
+  --sdmx-blue-a: #144b74;
+  --sdmx-blue-b: #6ca5da;
+  --sdmx-nav-grey: #737a7f;
+  --sdmx-divider: #dcdbd2;
+}
+
+[data-md-color-scheme="default"] .md-header {
+  background: #ffffff;
+  color: var(--sdmx-nav-grey);
+  box-shadow: none;
+  border-bottom: 1px solid var(--sdmx-divider);
+}
+
+[data-md-color-scheme="default"] .md-header__inner {
+  max-width: 1530px;
+  padding: 0.75rem 2rem 0.45rem;
+}
+
+[data-md-color-scheme="default"] .md-header__button.md-logo {
+  margin: 0;
+  padding: 0;
+}
+
+[data-md-color-scheme="default"] .md-header__button.md-logo img,
+[data-md-color-scheme="default"] .md-header__button.md-logo svg {
+  width: auto;
+  height: 2.9rem;
+}
+
+[data-md-color-scheme="default"] .md-header__title,
+[data-md-color-scheme="default"] .md-header__button,
+[data-md-color-scheme="default"] .md-header__option,
+[data-md-color-scheme="default"] .md-search__icon,
+[data-md-color-scheme="default"] .md-header-nav__button {
+  color: var(--sdmx-nav-grey);
+}
+
+.md-tabs {
+  background: linear-gradient(90deg, var(--sdmx-blue-a), var(--sdmx-blue-b));
+  color: #ffffff;
+}
+
+.md-tabs__list {
+  max-width: 1530px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.md-tabs__link {
+  display: block;
+  margin-top: 0.7rem;
+  margin-bottom: 0.65rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  white-space: normal;
+  text-align: center;
+  opacity: 1;
+}
+
+.md-tabs__item {
+  height: auto;
+}
+
+.md-version {
+  font-size: 0.65rem;
+}
+
+@media screen and (min-width: 60em) {
+  .md-search__input,
+  .md-search__suggest {
+    font-size: 0.7rem;
+  }
+}
+
+.md-tabs__link:hover,
+.md-tabs__link--active {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.18rem;
+}
+
+[data-md-color-scheme="slate"] .md-header {
+  background: #0f1a24;
+  border-bottom: 1px solid #2a3f52;
+}
+
+[data-md-color-scheme="slate"] .md-header__inner {
+  max-width: 1530px;
+  padding: 0.75rem 2rem 0.45rem;
+}
+
+[data-md-color-scheme="slate"] .md-header__button.md-logo img,
+[data-md-color-scheme="slate"] .md-header__button.md-logo svg {
+  width: auto;
+  height: 2.9rem;
+}
+
+[data-md-color-scheme="slate"] .md-tabs {
+  background: linear-gradient(90deg, #0f3653, #356b95);
+}
+
+@media screen and (max-width: 76.2344em) {
+  .md-tabs {
+    display: none;
+  }
+
+  .md-header__button[for="__drawer"] {
+    display: inline-flex;
+    order: -1;
+    margin-right: 0.35rem;
+  }
+
+  .md-header__button.md-logo {
+    order: 0;
+  }
+
+  .md-header__title {
+    order: 1;
+  }
+}
+
+@media screen and (max-width: 76.2344em) {
+  .md-header__inner,
+  [data-md-color-scheme="default"] .md-header__inner,
+  [data-md-color-scheme="slate"] .md-header__inner {
+    padding: 0.35rem 0.8rem;
+  }
+
+  [data-md-color-scheme="default"] .md-header__button.md-logo img,
+  [data-md-color-scheme="default"] .md-header__button.md-logo svg,
+  [data-md-color-scheme="slate"] .md-header__button.md-logo img,
+  [data-md-color-scheme="slate"] .md-header__button.md-logo svg {
+    height: 1.95rem;
+  }
+}
+
+/* Keep the site name in the header when scrolling. Material otherwise swaps it
+   for the page title once the page heading scrolls out of view. */
+.md-header__title--active .md-header__topic:first-child {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+  z-index: 0;
+}
+
+.md-header__title--active .md-header__topic + .md-header__topic {
+  opacity: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Smaller body text. Headings and inline code are sized in em, so they scale
+   with it. Screen only, so printing and PDF export keep their own size. */
+@media screen {
+  .md-typeset {
+    font-size: 0.65rem;
+  }
+}
+
+/* Make the footer "Contact us" link visible without hovering */
+.md-copyright__highlight a {
+  text-decoration: underline;
+}
+
+/* When a tab holds a single nested section, hide the tab name Material pins at
+   the top of the sidebar, so it isn't repeated above the section name. Desktop
+   only: the mobile drawer uses this label for navigation. */
+@media screen and (min-width: 76.25em) {
+  .md-nav--lifted
+    > .md-nav__list
+    > .md-nav__item--active
+    > .md-nav__link:has(
+      ~ .md-nav > .md-nav__list > .md-nav__item--section:only-child
+    ) {
+    display: none;
+  }
+
+  .md-nav--lifted
+    > .md-nav__list
+    > .md-nav__item--active
+    > .md-nav
+    > .md-nav__list
+    > .md-nav__item--section:only-child {
+    margin-top: 0;
+  }
+}
+
+/* Smaller text in the left and right sidebars. Material's default is 0.7rem.
+   Only where each sidebar is shown beside the page, so the mobile drawer keeps
+   its larger tap targets. */
+@media screen and (min-width: 60em) {
+  .md-sidebar--secondary .md-nav {
+    font-size: 0.62rem;
+  }
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary .md-nav {
+    font-size: 0.62rem;
+  }
+}
