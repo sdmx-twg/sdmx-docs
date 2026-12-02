@@ -1,0 +1,19 @@
+# SDMX 2.1 Documentation Discovery Map
+
+SDMX 2.1 Technical Specifications (consolidated version 2020). These are
+legacy specifications published as PDF, ZIP and Word documents; SDMX 3.1 is
+the current version.
+
+## Getting Started
+
+- [SDMX 2.1 landing page](https://sdmx-twg.github.io/sdmx-docs/2.1/): Links to
+	all SDMX 2.1 specification sections and supporting material.
+- [SDMX latest documentation](https://sdmx-twg.github.io/sdmx-docs/latest/):
+	Current version of the SDMX technical specifications.
+
+## Related repositories
+
+- [SDMX REST API v1.5.0](https://github.com/sdmx-twg/sdmx-rest/tree/v1.5.0)
+- [SDMX SOAP API](https://github.com/sdmx-twg/sdmx-soap)
+- [SDMX-JSON v1.0](https://github.com/sdmx-twg/sdmx-json/tree/v1.0)
+- [SDMX-CSV v1.0](https://github.com/sdmx-twg/sdmx-csv/tree/v1.0)
