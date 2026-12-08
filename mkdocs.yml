@@ -51,10 +51,6 @@ extra:
   tab_labels:
     Registry Specification and Logical Interfaces: Registry Specification
     Semantic Versioning Guidelines: Semantic Versioning
-  # Pages a component ships that this site leaves out. The Semantic Versioning
-  # Guidelines tab replaces the annex in the Technical Notes.
-  removed_pages:
-    - technical_notes/13_ANNEX_Semantic_Versioning.md
 
 validation:
   omitted_files: ignore
@@ -131,7 +127,6 @@ plugins:
 - search
 
 hooks:
-  - hooks/removed_pages.py
   - hooks/search_breadcrumbs.py
   - hooks/semver_directory_links.py
   - hooks/tab_labels.py
