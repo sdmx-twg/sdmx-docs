@@ -47,6 +47,10 @@ edit_uri: edit/main/docs/
 extra:
   version:
     provider: mike
+  # Shorter labels for the header tabs. The sidebar keeps the full nav title.
+  tab_labels:
+    Registry Specification and Logical Interfaces: Registry Specification
+    Semantic Versioning Guidelines: Semantic Versioning
 
 validation:
   omitted_files: ignore
@@ -74,6 +78,7 @@ nav:
 - Registry Specification and Logical Interfaces:
   - Registry Specification: "!include ./components/sdmx_registry/mkdocs_registry_specification.yml"
   - Logical Interfaces: "!include ./components/information_model/mkdocs_logical_interfaces.yml"
+- Semantic Versioning Guidelines: "!include ./components/mkdocs_semver.yml"
 - Technical Notes: "!include ./components/information_model/mkdocs_technical_notes.yml"
 - REST API:
   - REST API (2.2): "!include ./components/rest_api/mkdocs_rest_api.yml"
@@ -123,6 +128,8 @@ plugins:
 
 hooks:
   - hooks/search_breadcrumbs.py
+  - hooks/semver_directory_links.py
+  - hooks/tab_labels.py
 
 extra_javascript:
   - assets/anchors.js
