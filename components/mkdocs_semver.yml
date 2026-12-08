@@ -1,0 +1,43 @@
+# Navigation for the Semantic Versioning Guidelines.
+# The content lives in the components/semver submodule, which has no mkdocs.yml
+# or docs/ folder of its own, so this file sits beside it and points at its root.
+site_name: semver
+docs_dir: semver
+
+nav:
+- Introduction: README.md
+- Versioning in SDMX: Versioning in SDMX.md
+- General Recommendations for Maintainable Artefacts: General Recommendations for Maintainable Artefacts.md
+- Artefact Specific Recommendations:
+  - Categorisation: Artefact Specific Recommendations/Categorisation.md
+  - CategoryScheme: Artefact Specific Recommendations/CategoryScheme.md
+  - CategorySchemeMap: Artefact Specific Recommendations/CategorySchemeMap.md
+  - Codelist: Artefact Specific Recommendations/Codelist.md
+  - ConceptScheme: Artefact Specific Recommendations/ConceptScheme.md
+  - ConceptSchemeMap: Artefact Specific Recommendations/ConceptSchemeMap.md
+  - DataConstraint: Artefact Specific Recommendations/DataConstraint.md
+  - Dataflow: Artefact Specific Recommendations/Dataflow.md
+  - DataStructure: Artefact Specific Recommendations/DataStructure.md
+  - GeographicCodelist: Artefact Specific Recommendations/GeographicCodelist.md
+  - GeoGridCodelist: Artefact Specific Recommendations/GeoGridCodelist.md
+  - Hierarchy: Artefact Specific Recommendations/Hierarchy.md
+  - HierarchyAssociation: Artefact Specific Recommendations/HierarchyAssociation.md
+  - MetadataConstraint: Artefact Specific Recommendations/MetadataConstraint.md
+  - Metadataflow: Artefact Specific Recommendations/Metadataflow.md
+  - MetadataProvisionAgreement: Artefact Specific Recommendations/MetadataProvisionAgreement.md
+  - Metadataset: Artefact Specific Recommendations/Metadataset.md
+  - MetadataStructure: Artefact Specific Recommendations/MetadataStructure.md
+  - OrganisationSchemeMap: Artefact Specific Recommendations/OrganisationSchemeMap.md
+  - Process: Artefact Specific Recommendations/Process.md
+  - ProvisionAgreement: Artefact Specific Recommendations/ProvisionAgreement.md
+  - ReportingTaxonomy: Artefact Specific Recommendations/ReportingTaxonomy.md
+  - ReportingTaxonomyMap: Artefact Specific Recommendations/ReportingTaxonomyMap.md
+  - RepresentationMap: Artefact Specific Recommendations/RepresentationMap.md
+  - StructureMap: Artefact Specific Recommendations/StructureMap.md
+  - ValueList: Artefact Specific Recommendations/ValueList.md
+  - Artefacts with Fixed Versions:
+    - AgencyScheme: Artefact Specific Recommendations/Artefacts with Fixed Versions/AgencyScheme.md
+    - DataConsumerScheme: Artefact Specific Recommendations/Artefacts with Fixed Versions/DataConsumerScheme.md
+    - DataProviderScheme: Artefact Specific Recommendations/Artefacts with Fixed Versions/DataProviderScheme.md
+    - MetadataProviderScheme: Artefact Specific Recommendations/Artefacts with Fixed Versions/MetadataProviderScheme.md
+    - OrganisationUnitScheme: Artefact Specific Recommendations/Artefacts with Fixed Versions/OrganisationUnitScheme.md
