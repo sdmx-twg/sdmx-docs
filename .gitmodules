@@ -22,3 +22,7 @@
 	path = components/sdmx_registry
 	url = https://github.com/sdmx-twg/sdmx-registry.git
 	branch = docs_v3.0
+[submodule "components/semver"]
+	path = components/semver
+	url = https://github.com/sdmx-twg/semver.git
+	branch = SDMX-3.0
