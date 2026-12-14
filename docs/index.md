@@ -1,5 +1,11 @@
 # The standard for Statistical Data and Metadata
 
+!!! note "SDMx 3.2 is open for public review"
+
+    The draft SDMx 3.2 specifications are now available for public review. Read
+    the drafts and share your feedback in the
+    [SDMx 3.2 GitHub repository](https://github.com/sdmx-twg/sdmx-3_2_0).
+
 Welcome to the official technical documentation for **SDMx** - the standard for
 **S**tatistical **D**ata and **M**etadata
 
