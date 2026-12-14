@@ -7,8 +7,12 @@ Material uses a section's nav title for both. The short labels are set under
 import re
 from html import escape
 
-_TABS = re.compile(r'<nav class="md-tabs".*?</nav>', re.DOTALL)
-_LABEL = re.compile(r'(class="md-tabs__link">\s*)([^<]*?)(\s*</a>)')
+_TABS = re.compile(r'<nav\b[^>]*\bclass="md-tabs"[^>]*>.*?</nav>', re.DOTALL)
+# Match the tab link whatever its attribute order: the PDF export plugin
+# re-serialises each page before this hook runs and moves `class` before `href`.
+_LABEL = re.compile(
+    r'(<a\b[^>]*\bclass="md-tabs__link"[^>]*>\s*)([^<]*?)(\s*</a>)'
+)
 
 
 def on_post_page(output, *, page, config):
